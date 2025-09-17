@@ -1,0 +1,38 @@
+{
+  "name": "typescript-beta-theme",
+  "displayName": "TypeScript Beta Theme",
+  "description": "Custom TypeScript-focused color theme with light and dark variants",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "TypeScript Beta Light",
+        "uiTheme": "vs",
+        "path": "./themes/typescript-beta-light.json"
+      },
+      {
+        "label": "TypeScript Beta Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/typescript-beta-dark.json"
+      }
+    ]
+  },
+  "publisher": "georgemaine",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/georgemaine/typescript-beta-theme"
+  },
+  "keywords": [
+    "theme",
+    "typescript",
+    "color-theme",
+    "dark",
+    "light"
+  ]
+}
